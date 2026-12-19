@@ -1,0 +1,4 @@
+"NSAppleEventsUsageDescription" = "HomePad counts unread messages. If previews are enabled, it shares subjects and receipt times on your home network.";
+"NSCalendarsFullAccessUsageDescription" = "HomePad counts events. If previews are enabled, it shares titles and times on your home network.";
+"NSRemindersFullAccessUsageDescription" = "HomePad counts open reminders. If previews are enabled, it shares titles and due dates on your home network.";
+"NSLocalNetworkUsageDescription" = "HomePad serves the dashboard to your iPad on your private network.";

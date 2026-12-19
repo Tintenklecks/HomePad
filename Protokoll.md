@@ -1,0 +1,2 @@
+- 19.12.26 12:55 — Erfasse HomePad Build 7 als lokalen Ausgangsstand
+- 19.12.26 15:26 — Publish HomePad with English, German, French and Italian interfaces

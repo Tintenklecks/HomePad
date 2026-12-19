@@ -1,0 +1,6 @@
+{
+  "api": 1,
+  "id": "mac-battery",
+  "title": "Mac-Akku",
+  "interval": 60
+}

@@ -1,0 +1,4 @@
+"NSAppleEventsUsageDescription" = "HomePad compte les messages non lus. Si les aperçus sont activés, il partage leurs objets et heures de réception sur le réseau local.";
+"NSCalendarsFullAccessUsageDescription" = "HomePad compte les événements. Si les aperçus sont activés, il partage les titres et horaires sur le réseau local.";
+"NSRemindersFullAccessUsageDescription" = "HomePad compte les rappels en cours. Si les aperçus sont activés, il partage les titres et échéances sur le réseau local.";
+"NSLocalNetworkUsageDescription" = "HomePad met le tableau de bord à disposition de votre iPad sur le réseau privé.";

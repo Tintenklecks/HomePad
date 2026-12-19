@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HomePad</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="/static/icon.png">
+<link rel="stylesheet" href="/static/panel.css">
+</head>
+<body>
+<div id="top">
+  <img src="/static/icon.png" width="36" height="36" alt=""><b>HomePad</b>
+  <div id="sizing" role="group" aria-label="Bilddarstellung">
+    <button id="contain" aria-pressed="true">Ganzes Foto</button><button id="cover" aria-pressed="false">Bild füllen</button>
+  </div>
+  <div id="tools">
+    <span id="signal"><i></i><span id="connection">Verbinde</span></span>
+    <button id="play" aria-label="Automatischer Wechsel"><span class="ico i6"></span><span id="mode">Auto</span></button>
+    <button id="theme" aria-label="Farbschema wechseln"><span class="ico i8"></span></button>
+    <button id="customize" disabled>Anpassen</button>
+  </div>
+</div>
+<div id="main">
+  <div id="hero">
+    <div id="time"></div><div id="date"></div>
+    <button id="weather" aria-label="Sieben-Tage-Wetter"></button>
+  </div>
+  <div id="heading"></div>
+  <div id="cards"></div>
+  <button id="frame" aria-label="Vollbild öffnen"><span id="empty">Bild wird geladen …</span><img id="photo" alt=""></button>
+</div>
+<div id="nav">
+NAV_BUTTONS
+</div>
+<div id="story" role="dialog" aria-modal="true" aria-labelledby="source">
+  <div id="listHead"><button id="close">Schliessen</button><button id="back">‹ Schlagzeilen</button><b id="source"></b></div>
+  <div id="listBody"></div>
+</div>
+<div id="dockerDetails" role="dialog" aria-modal="true" aria-labelledby="dockerTitle">
+  <div id="dockerPanel">
+    <button id="dockerClose">Schliessen</button>
+    <h2 id="dockerTitle">Docker</h2>
+    <div id="dockerList"></div>
+  </div>
+</div>
+<div id="setup" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+  <div id="setupBar">
+    <button id="saveSetup">Speichern</button>
+    <button id="cancelSetup">Abbrechen</button>
+    <b id="setupTitle">Dieses Gerät</b>
+  </div>
+  <div id="setupBody">
+    <div id="preferences">
+      <label>Sprache<select id="language"><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="it">Italiano</option></select></label>
+      <label>Startansicht<select id="startView"></select></label>
+      <label>Automatischer Wechsel<select id="autoView"></select></label>
+    </div>
+    <label id="restoreLabel"><input type="checkbox" id="restoreFrame"> Bilderrahmen im selben Tab wiederherstellen</label>
+    <p>Wenn du „Bilder“ manuell öffnest, hat die Wiederherstellung beim Neuladen Vorrang vor der Startansicht.</p>
+    <h2>Widgets</h2>
+    <div id="setupPages"></div>
+    <div id="setupSlots"></div>
+    <button id="resetSetup">Mac-Vorgaben übernehmen</button>
+    <p id="storageNote" role="status"></p>
+  </div>
+</div>
+<script src="/translations.js"></script>
+<script src="/static/i18n.js"></script>
+<script src="/static/setup.js"></script>
+<script src="/static/panel.js"></script>
+</body></html>

@@ -1,0 +1,1637 @@
+{
+  " Uhr mindestens 50 % Niederschlagswahrscheinlichkeit": {
+    "en": " · At least 50% chance of precipitation",
+    "fr": " · Risque de précipitations de 50 % ou plus",
+    "it": " · Probabilità di precipitazioni di almeno il 50%"
+  },
+  " aktiv": {
+    "en": " active",
+    "fr": " en activité",
+    "it": " attivi"
+  },
+  " aktiv ›": {
+    "en": " active ›",
+    "fr": " en activité ›",
+    "it": " attivi ›"
+  },
+  " · 7 Tage · Open-Meteo": {
+    "en": " · 7 days · Open-Meteo",
+    "fr": " · 7 jours · Open-Meteo",
+    "it": " · 7 giorni · Open-Meteo"
+  },
+  " · Liste öffnen": {
+    "en": " · Open list",
+    "fr": " · Ouvrir la liste",
+    "it": " · Apri elenco"
+  },
+  " · Wind ": {
+    "en": " · Wind ",
+    "fr": " · Vent ",
+    "it": " · Vento "
+  },
+  " · Wind bis ": {
+    "en": " · Wind up to ",
+    "fr": " · Vent jusqu’à ",
+    "it": " · Vento fino a "
+  },
+  "%@ aktiv": {
+    "en": "%@ active",
+    "fr": "En activité · %@",
+    "it": "Attivi · %@"
+  },
+  "%@ ungelesen": {
+    "en": "Unread messages · %@",
+    "fr": "Messages non lus · %@",
+    "it": "Messaggi non letti · %@"
+  },
+  "1 Minute": {
+    "en": "1 minute",
+    "fr": "1 minute",
+    "it": "1 minuto"
+  },
+  "2 Minuten": {
+    "en": "2 minutes",
+    "fr": "2 minutes",
+    "it": "2 minuti"
+  },
+  "30 Sekunden": {
+    "en": "30 seconds",
+    "fr": "30 secondes",
+    "it": "30 secondi"
+  },
+  "3D-Druck": {
+    "en": "3D printing",
+    "fr": "Impression 3D",
+    "it": "Stampa 3D"
+  },
+  "5 Minuten": {
+    "en": "5 minutes",
+    "fr": "5 minutes",
+    "it": "5 minuti"
+  },
+  "7 Tage › · Open-Meteo": {
+    "en": "7 days › · Open-Meteo",
+    "fr": "7 jours › · Open-Meteo",
+    "it": "7 giorni › · Open-Meteo"
+  },
+  "Ab ": {
+    "en": "From ",
+    "fr": "Dès le ",
+    "it": "Dal "
+  },
+  "Abbrechen": {
+    "en": "Cancel",
+    "fr": "Annuler",
+    "it": "Annulla"
+  },
+  "Abruf ausgeschaltet.": {
+    "en": "Updates disabled.",
+    "fr": "Mises à jour désactivées.",
+    "it": "Aggiornamenti disattivati."
+  },
+  "Abrufintervalle in Sekunden": {
+    "en": "Refresh intervals in seconds",
+    "fr": "Intervalles en secondes",
+    "it": "Intervalli in secondi"
+  },
+  "Akku": {
+    "en": "Battery",
+    "fr": "Batterie",
+    "it": "Batteria"
+  },
+  "Aktiv": {
+    "en": "Active",
+    "fr": "Actif",
+    "it": "Attivo"
+  },
+  "Aktiv in 15 Min.": {
+    "en": "Active in 15 min",
+    "fr": "Actives en 15 min",
+    "it": "Attive in 15 min"
+  },
+  "Aktuell": {
+    "en": "Current",
+    "fr": "Lieu actuel",
+    "it": "Attuale"
+  },
+  "Alle Anzeigeoptionen und Intervalle im Browser bearbeiten": {
+    "en": "Edit display settings and intervals in the browser",
+    "fr": "Modifier l’affichage et les intervalles dans le navigateur",
+    "it": "Modifica visualizzazione e intervalli nel browser"
+  },
+  "Alle Docker-Container und Auslastung anzeigen": {
+    "en": "Show all Docker containers and usage",
+    "fr": "Afficher tous les conteneurs Docker et leur utilisation",
+    "it": "Mostra tutti i container Docker e il consumo di risorse"
+  },
+  "Alle Geräte im freigegebenen Netz können diese Listen ohne Anmeldung über HTTP lesen. Die jeweilige Quelle muss ebenfalls aktiviert sein.": {
+    "en": "All devices on the shared network can read these lists over HTTP without signing in. Enable each source separately.",
+    "fr": "Tous les appareils du réseau autorisé peuvent lire ces listes via HTTP sans connexion à un compte. Activez aussi la source correspondante.",
+    "it": "Tutti i dispositivi sulla rete autorizzata possono leggere questi elenchi via HTTP senza autenticazione. Attiva anche la relativa fonte."
+  },
+  "Alle Geräte im selben /24-Netz können die Anzeige und freigegebene Bilder über HTTP lesen.": {
+    "en": "All devices on the same /24 subnet can read the dashboard and shared pictures over HTTP.",
+    "fr": "Tous les appareils du même sous-réseau /24 peuvent consulter le tableau de bord et les images partagées via HTTP.",
+    "it": "Tutti i dispositivi sulla stessa sottorete /24 possono vedere il pannello e le immagini condivise via HTTP."
+  },
+  "Am Mac unter Zugriffe aktivieren.": {
+    "en": "Enable in Access on the Mac.",
+    "fr": "Activer dans Accès sur le Mac.",
+    "it": "Attiva in Accessi sul Mac."
+  },
+  "Anmeldeobjekt konnte nicht geändert werden.": {
+    "en": "Could not change the login item.",
+    "fr": "Impossible de modifier l’élément d’ouverture.",
+    "it": "Impossibile modificare l’elemento di login."
+  },
+  "Anpassen": {
+    "en": "Customize",
+    "fr": "Adapter",
+    "it": "Personalizza"
+  },
+  "Ansichtswechsel": {
+    "en": "Screen rotation",
+    "fr": "Défilement des vues",
+    "it": "Cambio vista"
+  },
+  "Anzeige": {
+    "en": "Display",
+    "fr": "Affichage",
+    "it": "Schermo"
+  },
+  "April": {
+    "en": "April",
+    "fr": "avril",
+    "it": "aprile"
+  },
+  "Artikel wird geladen …": {
+    "en": "Loading article…",
+    "fr": "Chargement de l’article…",
+    "it": "Caricamento articolo…"
+  },
+  "Artikeltext nicht verfügbar.": {
+    "en": "Article unavailable.",
+    "fr": "Article indisponible.",
+    "it": "Articolo non disponibile."
+  },
+  "Aufgaben": {
+    "en": "Tasks",
+    "fr": "Tâches",
+    "it": "Attività"
+  },
+  "August": {
+    "en": "August",
+    "fr": "août",
+    "it": "agosto"
+  },
+  "Aus": {
+    "en": "Off",
+    "fr": "Désactivé",
+    "it": "Disattivato"
+  },
+  "Aus deinem Home-Assistant-Profil": {
+    "en": "From your Home Assistant profile",
+    "fr": "Depuis votre profil Home Assistant",
+    "it": "Dal tuo profilo Home Assistant"
+  },
+  "Ausgewählter Ort": {
+    "en": "Selected location",
+    "fr": "Lieu sélectionné",
+    "it": "Località selezionata"
+  },
+  "Auslastung nicht verfügbar": {
+    "en": "Usage unavailable",
+    "fr": "Utilisation indisponible",
+    "it": "Consumi non disponibili"
+  },
+  "Ausschalten": {
+    "en": "Turn off",
+    "fr": "Désactiver",
+    "it": "Disattiva"
+  },
+  "Automatischer Wechsel": {
+    "en": "Auto-rotate",
+    "fr": "Défilement auto",
+    "it": "Cambio automatico"
+  },
+  "Basel": {
+    "en": "Basel",
+    "fr": "Bâle",
+    "it": "Basilea"
+  },
+  "Bedeckt": {
+    "en": "Overcast",
+    "fr": "Couvert",
+    "it": "Coperto"
+  },
+  "Bedienelemente einblenden": {
+    "en": "Show controls",
+    "fr": "Afficher les commandes",
+    "it": "Mostra comandi"
+  },
+  "Bei aktiviertem Freigabeordner werden dessen Bilder im Heimnetz sichtbar. Deine Fotos-Mediathek bleibt privat.": {
+    "en": "When enabled, pictures in the shared folder are visible on the home network. Your Photos library stays private.",
+    "fr": "Une fois le partage activé, les images du dossier sont visibles sur le réseau local. Votre photothèque reste privée.",
+    "it": "Con la condivisione attiva, le immagini della cartella sono visibili sulla rete domestica. La libreria di Foto rimane privata."
+  },
+  "Bei der Anmeldung starten": {
+    "en": "Open at login",
+    "fr": "Ouvrir à la connexion",
+    "it": "Apri al login"
+  },
+  "Beispiel hinzufügen": {
+    "en": "Add example",
+    "fr": "Ajouter un exemple",
+    "it": "Aggiungi esempio"
+  },
+  "Beispiel hinzugefügt. Noch nicht freigegeben.": {
+    "en": "Example added. Approval required.",
+    "fr": "Exemple ajouté. Autorisation requise.",
+    "it": "Esempio aggiunto. Autorizzazione richiesta."
+  },
+  "Beispiel konnte nicht hinzugefügt werden.": {
+    "en": "Could not add the example.",
+    "fr": "Impossible d’ajouter l’exemple.",
+    "it": "Impossibile aggiungere l’esempio."
+  },
+  "Bern": {
+    "en": "Bern",
+    "fr": "Berne",
+    "it": "Berna"
+  },
+  "Bestanden": {
+    "en": "Passed",
+    "fr": "Réussis",
+    "it": "Superati"
+  },
+  "Betreff ungelesener Mails": {
+    "en": "Unread email subjects",
+    "fr": "Objets des e-mails non lus",
+    "it": "Oggetti delle email non lette"
+  },
+  "Bild füllen": {
+    "en": "Fill frame",
+    "fr": "Remplir",
+    "it": "Riempi"
+  },
+  "Bild wird geladen …": {
+    "en": "Loading photo…",
+    "fr": "Chargement de la photo…",
+    "it": "Caricamento foto…"
+  },
+  "Bilddarstellung": {
+    "en": "Photo sizing",
+    "fr": "Format de photo",
+    "it": "Formato foto"
+  },
+  "Bilder": {
+    "en": "Photos",
+    "fr": "Photos",
+    "it": "Foto"
+  },
+  "Bilderrahmen": {
+    "en": "Photo frame",
+    "fr": "Cadre photo",
+    "it": "Cornice digitale"
+  },
+  "Bilderrahmen im selben Tab wiederherstellen": {
+    "en": "Restore the photo frame in this tab",
+    "fr": "Restaurer le cadre photo dans cet onglet",
+    "it": "Ripristina la cornice nella stessa scheda"
+  },
+  "Bildwechsel in Sekunden": {
+    "en": "Seconds per photo",
+    "fr": "Secondes par photo",
+    "it": "Secondi per foto"
+  },
+  "Bitte Einstellungen prüfen und Seite neu laden.": {
+    "en": "Check settings and reload the page.",
+    "fr": "Vérifiez les réglages et rechargez la page.",
+    "it": "Verifica le impostazioni e ricarica la pagina."
+  },
+  "Bitte Mail und Datenschutz & Sicherheit → Automation prüfen.": {
+    "en": "Check Mail and Privacy & Security → Automation.",
+    "fr": "Vérifiez Mail et Confidentialité et sécurité → Automatisation.",
+    "it": "Verifica Mail e Privacy e sicurezza → Automazione."
+  },
+  "Bitte Namen, Home-Freigabe und Textausgabe des Kurzbefehls prüfen.": {
+    "en": "Check the shortcut name, Home permission and text output.",
+    "fr": "Vérifiez le nom du raccourci, l’autorisation Maison et le texte renvoyé.",
+    "it": "Verifica il nome del comando, il permesso per Casa e il testo restituito."
+  },
+  "Bitte Plugins neu laden und erneut prüfen.": {
+    "en": "Reload plugins and try again.",
+    "fr": "Rechargez les modules et réessayez.",
+    "it": "Ricarica i plugin e riprova."
+  },
+  "Bitte Zugriff in Datenschutz & Sicherheit prüfen.": {
+    "en": "Check access in Privacy & Security.",
+    "fr": "Vérifiez l’accès dans Confidentialité et sécurité.",
+    "it": "Verifica i permessi in Privacy e sicurezza."
+  },
+  "Bitte am Mac unter Zugriffe den Vault wählen.": {
+    "en": "Choose a vault under Access on the Mac.",
+    "fr": "Choisissez un coffre sous Accès sur le Mac.",
+    "it": "Scegli un vault in Accessi sul Mac."
+  },
+  "Bitte mindestens zwei Zeichen eingeben.": {
+    "en": "Enter at least two characters.",
+    "fr": "Saisissez au moins deux caractères.",
+    "it": "Inserisci almeno due caratteri."
+  },
+  "Container": {
+    "en": "Container",
+    "fr": "Conteneur",
+    "it": "Container"
+  },
+  "Container aktiv": {
+    "en": "Active containers",
+    "fr": "Conteneurs actifs",
+    "it": "Container attivi"
+  },
+  "Das externe Programm läuft mit deinen Benutzerrechten, sobald es einem Widget zugewiesen ist. Es kann auch auf Dateien und Netzwerk zugreifen.\n\n%@": {
+    "en": "This program runs with your user privileges when assigned to a widget. It can access files and the network.\n\n%@",
+    "fr": "Ce programme s’exécute avec vos droits dès son affectation à un widget. Il peut accéder aux fichiers et au réseau.\n\n%@",
+    "it": "Questo programma viene eseguito con i tuoi permessi quando viene assegnato a un widget. Può accedere ai file e alla rete.\n\n%@"
+  },
+  "Dashboard im privaten Netz auf %@ freigeben": {
+    "en": "Share dashboard on the private network at %@",
+    "fr": "Partager le tableau de bord sur le réseau privé à %@",
+    "it": "Condividi il pannello sulla rete privata a %@"
+  },
+  "Dashboard öffnen": {
+    "en": "Open dashboard",
+    "fr": "Ouvrir le tableau de bord",
+    "it": "Apri pannello"
+  },
+  "Deaktivieren": {
+    "en": "Disable",
+    "fr": "Désactiver",
+    "it": "Disattiva"
+  },
+  "Dezember": {
+    "en": "December",
+    "fr": "décembre",
+    "it": "dicembre"
+  },
+  "Die Auswahl gilt nur für diesen Browser unter ": {
+    "en": "These settings apply only to this browser at ",
+    "fr": "Ces réglages concernent uniquement ce navigateur sur ",
+    "it": "Queste impostazioni valgono solo per questo browser su "
+  },
+  "Die Suche sendet den Ortsnamen an Open-Meteo (GeoNames). Ein Klick auf einen Treffer speichert den Ort für alle Panels.": {
+    "en": "Search sends the place name to Open-Meteo (GeoNames). Select a result to save it for all panels.",
+    "fr": "La recherche envoie le nom à Open-Meteo (GeoNames). Choisissez un résultat pour tous les écrans.",
+    "it": "La ricerca invia il nome a Open-Meteo (GeoNames). Scegli un risultato per salvarlo su tutti i pannelli."
+  },
+  "Dienstag": {
+    "en": "Tuesday",
+    "fr": "Mardi",
+    "it": "Martedì"
+  },
+  "Dienste": {
+    "en": "Services",
+    "fr": "Services",
+    "it": "Servizi"
+  },
+  "Dieses Gerät": {
+    "en": "This device",
+    "fr": "Cet appareil",
+    "it": "Questo dispositivo"
+  },
+  "Disk": {
+    "en": "Disk",
+    "fr": "Disque",
+    "it": "Disco"
+  },
+  "Docker Desktop prüfen": {
+    "en": "Check Docker Desktop",
+    "fr": "Vérifier Docker Desktop",
+    "it": "Verifica Docker Desktop"
+  },
+  "Donnerstag": {
+    "en": "Thursday",
+    "fr": "Jeudi",
+    "it": "Giovedì"
+  },
+  "Druckstatus": {
+    "en": "Print status",
+    "fr": "Impression",
+    "it": "Stato stampa"
+  },
+  "Dunkel": {
+    "en": "Dark",
+    "fr": "Sombre",
+    "it": "Scuro"
+  },
+  "Eigene Bilder aus ~/Library/Application Support/HomePad/Bilder sind bei aktivem Freigabeordner für das zugelassene Netz sichtbar.": {
+    "en": "When sharing is enabled, devices on the allowed network can see pictures in ~/Library/Application Support/HomePad/Bilder.",
+    "fr": "Si le partage est activé, les appareils du réseau autorisé peuvent voir les images de ~/Library/Application Support/HomePad/Bilder.",
+    "it": "Se la condivisione è attiva, i dispositivi sulla rete autorizzata possono vedere le immagini in ~/Library/Application Support/HomePad/Bilder."
+  },
+  "Ein": {
+    "en": "On",
+    "fr": "Activé",
+    "it": "Attivo"
+  },
+  "Einstellungen konnten nicht geladen werden.": {
+    "en": "Could not load settings.",
+    "fr": "Impossible de charger les réglages.",
+    "it": "Impossibile caricare le impostazioni."
+  },
+  "Einstellungen und Plugins …": {
+    "en": "Settings & Plugins…",
+    "fr": "Réglages et modules…",
+    "it": "Impostazioni e plugin…"
+  },
+  "Empfangen": {
+    "en": "Received",
+    "fr": "Reçus",
+    "it": "Ricevuti"
+  },
+  "Entwicklung": {
+    "en": "Development",
+    "fr": "Développement",
+    "it": "Sviluppo"
+  },
+  "Entwicklung & System": {
+    "en": "Development & System",
+    "fr": "Développement et système",
+    "it": "Sviluppo e sistema"
+  },
+  "Erinnerungen": {
+    "en": "Reminders",
+    "fr": "Rappels",
+    "it": "Promemoria"
+  },
+  "Erstelle in Kurzbefehle „HomePad Status“. Lies einen Gerätestatus aus und gib als Text eine Zahl, Temperatur oder Ein/Aus zurück. Nur einen eigenen, rein lesenden Kurzbefehl verwenden. Er läuft regelmässig für Smart Home.": {
+    "en": "Create “HomePad Status” in Shortcuts. Read an accessory state and return a number, temperature or On/Off as text. Use your own read-only shortcut. Smart Home runs it regularly.",
+    "fr": "Créez « HomePad Status » dans Raccourcis. Lisez l’état d’un accessoire et renvoyez un nombre, une température ou On/Off sous forme de texte. Utilisez votre propre raccourci en lecture seule. Maison connectée l’exécute régulièrement.",
+    "it": "Crea “HomePad Status” in Comandi Rapidi. Leggi lo stato di un accessorio e restituisci un numero, la temperatura o On/Off come testo. Usa un tuo comando di sola lettura. Casa intelligente lo esegue regolarmente."
+  },
+  "Farbschema": {
+    "en": "Appearance",
+    "fr": "Apparence",
+    "it": "Aspetto"
+  },
+  "Farbschema wechseln": {
+    "en": "Switch appearance",
+    "fr": "Changer l’apparence",
+    "it": "Cambia aspetto"
+  },
+  "Februar": {
+    "en": "February",
+    "fr": "février",
+    "it": "febbraio"
+  },
+  "Fehler": {
+    "en": "Errors",
+    "fr": "Erreurs",
+    "it": "Errori"
+  },
+  "Fehlgeschlagen": {
+    "en": "Failed",
+    "fr": "Échecs",
+    "it": "Falliti"
+  },
+  "Freigabe konnte nicht gespeichert werden.": {
+    "en": "Could not save access settings.",
+    "fr": "Impossible d’enregistrer les autorisations.",
+    "it": "Impossibile salvare i permessi."
+  },
+  "Freigabeordner": {
+    "en": "Shared folder",
+    "fr": "Dossier partagé",
+    "it": "Cartella condivisa"
+  },
+  "Freigabeordner öffnen": {
+    "en": "Open shared folder",
+    "fr": "Ouvrir le dossier partagé",
+    "it": "Apri cartella condivisa"
+  },
+  "Freigeben": {
+    "en": "Allow",
+    "fr": "Autoriser",
+    "it": "Consenti"
+  },
+  "Freigeben …": {
+    "en": "Allow…",
+    "fr": "Autoriser…",
+    "it": "Consenti…"
+  },
+  "Freigegeben. Unter Widgets einen Platz wählen.": {
+    "en": "Allowed. Choose a slot in Widgets.",
+    "fr": "Autorisé. Choisissez un emplacement dans Widgets.",
+    "it": "Autorizzato. Scegli una posizione in Widget."
+  },
+  "Freigegebene Werte erscheinen im Heimnetz. Ausschalten stoppt den Abruf in HomePad. Systemrechte verwaltest du in Datenschutz & Sicherheit.": {
+    "en": "Shared values are visible on your home network. Turning a source off stops updates in HomePad. Manage system permissions in Privacy & Security.",
+    "fr": "Les données partagées sont visibles sur le réseau local. Désactiver une source arrête sa mise à jour dans HomePad. Gérez les autorisations dans Confidentialité et sécurité.",
+    "it": "I dati condivisi sono visibili sulla rete domestica. Disattivando una fonte, HomePad smette di aggiornarla. Gestisci i permessi in Privacy e sicurezza."
+  },
+  "Freitag": {
+    "en": "Friday",
+    "fr": "Vendredi",
+    "it": "Venerdì"
+  },
+  "Für Termine und offene Aufgaben benötigt HomePad Vollzugriff.": {
+    "en": "HomePad needs full access to events and open tasks.",
+    "fr": "HomePad a besoin d’un accès complet aux événements et aux tâches en cours.",
+    "it": "HomePad richiede l’accesso completo agli eventi e alle attività aperte."
+  },
+  "G-Code-Dateien": {
+    "en": "G-code files",
+    "fr": "Fichiers G-code",
+    "it": "File G-code"
+  },
+  "Ganzes Foto": {
+    "en": "Fit photo",
+    "fr": "Ajuster",
+    "it": "Adatta"
+  },
+  "Genf": {
+    "en": "Geneva",
+    "fr": "Genève",
+    "it": "Ginevra"
+  },
+  "Gesamt": {
+    "en": "Total",
+    "fr": "Total",
+    "it": "Totale"
+  },
+  "Gesendet": {
+    "en": "Sent",
+    "fr": "Envoyés",
+    "it": "Inviati"
+  },
+  "Gespeichert": {
+    "en": "Saved",
+    "fr": "Enregistré",
+    "it": "Salvato"
+  },
+  "Gesperrt · Einstellungen öffnen": {
+    "en": "Blocked · Open Settings",
+    "fr": "Bloqué · Ouvrir Réglages",
+    "it": "Bloccato · Apri Impostazioni"
+  },
+  "Gewitter": {
+    "en": "Thunderstorms",
+    "fr": "Orages",
+    "it": "Temporali"
+  },
+  "Geändert": {
+    "en": "Modified",
+    "fr": "Modifiés",
+    "it": "Modificati"
+  },
+  "GiB frei": {
+    "en": "GiB free",
+    "fr": "Gio libres",
+    "it": "GiB liberi"
+  },
+  "HA · Licht an": {
+    "en": "HA · Lights on",
+    "fr": "HA · Éclairages",
+    "it": "HA · Luci accese"
+  },
+  "HA · Nicht verfügbar": {
+    "en": "HA · Unavailable",
+    "fr": "HA · Indisponibles",
+    "it": "HA · Non disponibili"
+  },
+  "HA · Schalter an": {
+    "en": "HA · Switches on",
+    "fr": "HA · Interrupteurs",
+    "it": "HA · Interruttori"
+  },
+  "HTTP im vertrauten Netz erlauben · Token wird unverschlüsselt gesendet": {
+    "en": "Allow HTTP on a trusted network · The token will be sent unencrypted",
+    "fr": "Autoriser HTTP sur un réseau de confiance · Le jeton sera transmis en clair",
+    "it": "Consenti HTTP su una rete fidata · Il token verrà inviato in chiaro"
+  },
+  "Hell": {
+    "en": "Light",
+    "fr": "Clair",
+    "it": "Chiaro"
+  },
+  "Heute": {
+    "en": "Today",
+    "fr": "Aujourd’hui",
+    "it": "Oggi"
+  },
+  "HomePad beenden": {
+    "en": "Quit HomePad",
+    "fr": "Quitter HomePad",
+    "it": "Esci da HomePad"
+  },
+  "HomePad zählt nur Markdown-Dateien im ausgewählten Ordner und seinen Unterordnern.": {
+    "en": "HomePad only counts Markdown files in this folder and its subfolders.",
+    "fr": "HomePad compte uniquement les fichiers Markdown de ce dossier et de ses sous-dossiers.",
+    "it": "HomePad conta solo i file Markdown nella cartella e nelle sottocartelle."
+  },
+  "HomePad · Einstellungen": {
+    "en": "HomePad · Settings",
+    "fr": "HomePad · Réglages",
+    "it": "HomePad · Impostazioni"
+  },
+  "HomePad · nur lokal": {
+    "en": "HomePad · Local only",
+    "fr": "HomePad · Accès local",
+    "it": "HomePad · Solo locale"
+  },
+  "HomePad-Ordner nicht verfügbar.": {
+    "en": "HomePad folder unavailable.",
+    "fr": "Dossier HomePad indisponible.",
+    "it": "Cartella HomePad non disponibile."
+  },
+  "ISO-Jahr": {
+    "en": "ISO year",
+    "fr": "Année ISO",
+    "it": "Anno ISO"
+  },
+  "Im Heimnetz": {
+    "en": "Home network",
+    "fr": "Réseau local",
+    "it": "Rete domestica"
+  },
+  "Im Heimnetz sichtbar sind die Namen der laufenden Container sowie CPU- und RAM-Werte.": {
+    "en": "Running container names, CPU and RAM usage are visible on the home network.",
+    "fr": "Les noms des conteneurs actifs et leur utilisation du processeur et de la mémoire sont visibles sur le réseau local.",
+    "it": "I nomi dei container attivi e l’uso di CPU e RAM sono visibili sulla rete domestica."
+  },
+  "Im Schlüsselbund gespeichert": {
+    "en": "Stored in Keychain",
+    "fr": "Enregistré dans le trousseau",
+    "it": "Salvato nel portachiavi"
+  },
+  "Januar": {
+    "en": "January",
+    "fr": "janvier",
+    "it": "gennaio"
+  },
+  "Juli": {
+    "en": "July",
+    "fr": "juillet",
+    "it": "luglio"
+  },
+  "Juni": {
+    "en": "June",
+    "fr": "juin",
+    "it": "giugno"
+  },
+  "Kalender": {
+    "en": "Calendar",
+    "fr": "Calendrier",
+    "it": "Calendario"
+  },
+  "Kalender & Aufgaben": {
+    "en": "Calendar & Tasks",
+    "fr": "Agenda et tâches",
+    "it": "Calendario e attività"
+  },
+  "Kalenderwoche": {
+    "en": "Week number",
+    "fr": "Semaine",
+    "it": "Settimana"
+  },
+  "Kein Bild verfügbar": {
+    "en": "No photo available",
+    "fr": "Aucune photo disponible",
+    "it": "Nessuna foto disponibile"
+  },
+  "Kein Build-Protokoll": {
+    "en": "No build log",
+    "fr": "Aucun journal de compilation",
+    "it": "Nessun log di build"
+  },
+  "Kein Treffer. Der bisherige Ort bleibt ausgewählt.": {
+    "en": "No results. The previous selection is unchanged.",
+    "fr": "Aucun résultat. Le lieu précédent reste sélectionné.",
+    "it": "Nessun risultato. La località precedente rimane selezionata."
+  },
+  "Kein Treffer. Prüfe den Ortsnamen.": {
+    "en": "No results. Check the spelling.",
+    "fr": "Aucun résultat. Vérifiez le nom.",
+    "it": "Nessun risultato. Verifica il nome."
+  },
+  "Kein Zugriff": {
+    "en": "No access",
+    "fr": "Accès refusé",
+    "it": "Nessun accesso"
+  },
+  "Keine Antwort · Zugriff prüfen": {
+    "en": "No response · Check access",
+    "fr": "Aucune réponse · Vérifier l’accès",
+    "it": "Nessuna risposta · Verifica accesso"
+  },
+  "Keine Testpakete": {
+    "en": "No test bundles",
+    "fr": "Aucun résultat de test",
+    "it": "Nessun risultato dei test"
+  },
+  "Keine laufenden Container": {
+    "en": "No running containers",
+    "fr": "Aucun conteneur actif",
+    "it": "Nessun container attivo"
+  },
+  "Keine lokalen Sitzungsordner gefunden.": {
+    "en": "No local session folders found.",
+    "fr": "Aucun dossier de session local.",
+    "it": "Nessuna cartella locale delle sessioni."
+  },
+  "Keine private IPv4-Adresse mit Netzmaske /24 auf en0.": {
+    "en": "No private IPv4 address with a /24 mask on en0.",
+    "fr": "Aucune adresse IPv4 privée avec masque /24 sur en0.",
+    "it": "Nessun indirizzo IPv4 privato con maschera /24 su en0."
+  },
+  "Keiner erkannt": {
+    "en": "None detected",
+    "fr": "Non détectée",
+    "it": "Non rilevata"
+  },
+  "Klar": {
+    "en": "Clear",
+    "fr": "Dégagé",
+    "it": "Sereno"
+  },
+  "Konfiguration nicht lesbar. Standardwerte aktiv.": {
+    "en": "Could not read settings. Using defaults.",
+    "fr": "Réglages illisibles. Valeurs par défaut utilisées.",
+    "it": "Impostazioni illeggibili. Uso i valori predefiniti."
+  },
+  "Kopiere ein .homepadplugin in den Ordner und lade die Liste neu. Aktiviere nur Programme, denen du vertraust. Wähle anschliessend unter Widgets einen Platz.": {
+    "en": "Copy a .homepadplugin into the folder and reload the list. Only enable programs you trust. Then choose a slot under Widgets.",
+    "fr": "Copiez un .homepadplugin dans le dossier et rechargez la liste. N’activez que des programmes de confiance. Choisissez ensuite un emplacement dans Widgets.",
+    "it": "Copia un .homepadplugin nella cartella e ricarica l’elenco. Attiva solo programmi fidati. Scegli quindi una posizione in Widget."
+  },
+  "Kopieren": {
+    "en": "Copy",
+    "fr": "Copier",
+    "it": "Copia"
+  },
+  "Kurzbefehl prüfen": {
+    "en": "Check shortcut",
+    "fr": "Vérifier raccourci",
+    "it": "Verifica comando"
+  },
+  "Kurzbefehl „HomePad Status“": {
+    "en": "“HomePad Status” shortcut",
+    "fr": "Raccourci « HomePad Status »",
+    "it": "Comando rapido “HomePad Status”"
+  },
+  "Kurzbefehle öffnen": {
+    "en": "Open Shortcuts",
+    "fr": "Ouvrir Raccourcis",
+    "it": "Apri Comandi Rapidi"
+  },
+  "Ladestand": {
+    "en": "Charge",
+    "fr": "Charge",
+    "it": "Carica"
+  },
+  "Langzeit-Token": {
+    "en": "Long-lived token",
+    "fr": "Jeton longue durée",
+    "it": "Token a lunga durata"
+  },
+  "Lauschende TCP-Ports": {
+    "en": "Listening TCP ports",
+    "fr": "Ports TCP en écoute",
+    "it": "Porte TCP in ascolto"
+  },
+  "Leicht bewölkt": {
+    "en": "Partly cloudy",
+    "fr": "Peu nuageux",
+    "it": "Poco nuvoloso"
+  },
+  "Letzte Themen": {
+    "en": "Recent topics",
+    "fr": "Sujets récents",
+    "it": "Argomenti recenti"
+  },
+  "Letzte Änderung": {
+    "en": "Last change",
+    "fr": "Modification",
+    "it": "Ultima modifica"
+  },
+  "Letzter Build": {
+    "en": "Last build",
+    "fr": "Compilation",
+    "it": "Ultima build"
+  },
+  "Liste nicht verfügbar. Bitte erneut öffnen.": {
+    "en": "List unavailable. Try opening it again.",
+    "fr": "Liste indisponible. Rouvrez-la.",
+    "it": "Elenco non disponibile. Riprova ad aprirlo."
+  },
+  "Lokale Einstellungen für alle verbundenen Panels. Änderungen werden beim nächsten Abruf sichtbar.": {
+    "en": "Settings for all connected panels. Changes appear on the next refresh.",
+    "fr": "Réglages pour tous les écrans connectés. Les changements apparaissent à la prochaine actualisation.",
+    "it": "Impostazioni per tutti i pannelli connessi. Le modifiche appaiono al prossimo aggiornamento."
+  },
+  "Lokale Sitzungen mit Änderungen in den letzten 15 Minuten. Codex wertet zusätzlich Start- und Endmarken aus.": {
+    "en": "Local sessions changed in the last 15 minutes. HomePad also checks start and end events for Codex.",
+    "fr": "Sessions locales modifiées au cours des 15 dernières minutes. Pour Codex, HomePad vérifie aussi le début et la fin des sessions.",
+    "it": "Sessioni locali modificate negli ultimi 15 minuti. Per Codex, HomePad verifica anche gli eventi di inizio e fine."
+  },
+  "Lokaler Docker-Socket nicht verfügbar": {
+    "en": "Local Docker socket unavailable",
+    "fr": "Socket Docker local indisponible",
+    "it": "Socket Docker locale non disponibile"
+  },
+  "Luzern": {
+    "en": "Lucerne",
+    "fr": "Lucerne",
+    "it": "Lucerna"
+  },
+  "Lädt": {
+    "en": "Charging",
+    "fr": "En charge",
+    "it": "In carica"
+  },
+  "Lädt nicht": {
+    "en": "Not charging",
+    "fr": "Pas en charge",
+    "it": "Non in carica"
+  },
+  "Lädt …": {
+    "en": "Loading…",
+    "fr": "Chargement…",
+    "it": "Caricamento…"
+  },
+  "Mac aktiv seit": {
+    "en": "Mac running since",
+    "fr": "Mac actif depuis",
+    "it": "Mac attivo dal"
+  },
+  "Mac-Akku": {
+    "en": "Mac battery",
+    "fr": "Batterie du Mac",
+    "it": "Batteria del Mac"
+  },
+  "Mac-Vorgaben übernehmen": {
+    "en": "Use Mac defaults",
+    "fr": "Utiliser les réglages du Mac",
+    "it": "Usa le impostazioni del Mac"
+  },
+  "Mai": {
+    "en": "May",
+    "fr": "mai",
+    "it": "maggio"
+  },
+  "Mail ungelesen": {
+    "en": "Unread mail",
+    "fr": "E-mails non lus",
+    "it": "Email non lette"
+  },
+  "Mail öffnen": {
+    "en": "Open Mail",
+    "fr": "Ouvrir Mail",
+    "it": "Apri Mail"
+  },
+  "Markdown-Dateien": {
+    "en": "Markdown files",
+    "fr": "Fichiers Markdown",
+    "it": "File Markdown"
+  },
+  "Mehrere Treffer. Bitte unter „Ausgewählter Ort“ den passenden Eintrag wählen.": {
+    "en": "Multiple results. Pick one under Selected location.",
+    "fr": "Plusieurs résultats. Choisissez un lieu dans la liste.",
+    "it": "Più risultati. Scegli una località dall’elenco."
+  },
+  "Meist klar": {
+    "en": "Mostly clear",
+    "fr": "Plutôt dégagé",
+    "it": "Prevalentemente sereno"
+  },
+  "Mittwoch": {
+    "en": "Wednesday",
+    "fr": "Mercredi",
+    "it": "Mercoledì"
+  },
+  "Montag": {
+    "en": "Monday",
+    "fr": "Lundi",
+    "it": "Lunedì"
+  },
+  "März": {
+    "en": "March",
+    "fr": "mars",
+    "it": "marzo"
+  },
+  "Nebel": {
+    "en": "Fog",
+    "fr": "Brouillard",
+    "it": "Nebbia"
+  },
+  "Netzfreigabe ausschalten": {
+    "en": "Stop network sharing",
+    "fr": "Arrêter le partage réseau",
+    "it": "Interrompi condivisione in rete"
+  },
+  "Netzteil": {
+    "en": "AC adapter",
+    "fr": "Secteur",
+    "it": "Alimentatore"
+  },
+  "Netzwerk": {
+    "en": "Network",
+    "fr": "Réseau",
+    "it": "Rete"
+  },
+  "Neu laden": {
+    "en": "Reload",
+    "fr": "Recharger",
+    "it": "Ricarica"
+  },
+  "Nieselregen": {
+    "en": "Drizzle",
+    "fr": "Bruine",
+    "it": "Pioviggine"
+  },
+  "Noch keine Plugins": {
+    "en": "No plugins yet",
+    "fr": "Aucun module",
+    "it": "Nessun plugin"
+  },
+  "November": {
+    "en": "November",
+    "fr": "novembre",
+    "it": "novembre"
+  },
+  "Nur Dateizahlen werden angezeigt. Der Mac merkt sich den ausgewählten Ordner.": {
+    "en": "Only file counts are shown. The Mac remembers the selected folder.",
+    "fr": "Seul le nombre de fichiers est affiché. Le Mac mémorise le dossier choisi.",
+    "it": "Appare solo il numero di file. Il Mac ricorda la cartella selezionata."
+  },
+  "Obsidian-Vault auswählen …": {
+    "en": "Choose Obsidian vault…",
+    "fr": "Choisir le coffre Obsidian…",
+    "it": "Scegli il vault di Obsidian…"
+  },
+  "Obsidian-Vault für HomePad": {
+    "en": "Obsidian vault for HomePad",
+    "fr": "Coffre Obsidian pour HomePad",
+    "it": "Vault di Obsidian per HomePad"
+  },
+  "Offene Aufgaben": {
+    "en": "Open tasks",
+    "fr": "Tâches ouvertes",
+    "it": "Attività aperte"
+  },
+  "Offline · letzter Stand": {
+    "en": "Offline · Last update",
+    "fr": "Hors ligne · Dernier état",
+    "it": "Offline · Ultimi dati"
+  },
+  "Ohne Betreff": {
+    "en": "No subject",
+    "fr": "Sans objet",
+    "it": "Senza oggetto"
+  },
+  "Ohne Termin": {
+    "en": "No due date",
+    "fr": "Sans échéance",
+    "it": "Senza scadenza"
+  },
+  "Ohne Titel": {
+    "en": "Untitled",
+    "fr": "Sans titre",
+    "it": "Senza titolo"
+  },
+  "Oktober": {
+    "en": "October",
+    "fr": "octobre",
+    "it": "ottobre"
+  },
+  "Ordnerfreigabe konnte nicht gespeichert werden.": {
+    "en": "Could not save folder access.",
+    "fr": "Impossible d’enregistrer l’accès au dossier.",
+    "it": "Impossibile salvare l’accesso alla cartella."
+  },
+  "Original bei SRF öffnen ↗": {
+    "en": "Read original on SRF ↗",
+    "fr": "Lire sur SRF ↗",
+    "it": "Leggi su SRF ↗"
+  },
+  "Ort gefunden. Zum Übernehmen speichern.": {
+    "en": "Location found. Save to apply.",
+    "fr": "Lieu trouvé. Enregistrez pour appliquer.",
+    "it": "Località trovata. Salva per applicare."
+  },
+  "Ort konnte nicht gespeichert werden.": {
+    "en": "Could not save the location.",
+    "fr": "Impossible d’enregistrer le lieu.",
+    "it": "Impossibile salvare la località."
+  },
+  "Ort oder Postleitzahl": {
+    "en": "Place or postal code",
+    "fr": "Lieu ou code postal",
+    "it": "Località o codice postale"
+  },
+  "Ortsname oder Postleitzahl mit Open-Meteo und GeoNames suchen. Treffer auswählen und unten speichern.": {
+    "en": "Search by place or postal code with Open-Meteo and GeoNames. Select a result and save below.",
+    "fr": "Cherchez un lieu ou un code postal avec Open-Meteo et GeoNames. Sélectionnez un résultat et enregistrez en bas.",
+    "it": "Cerca località o codice postale con Open-Meteo e GeoNames. Scegli un risultato e salva in basso."
+  },
+  "Pause": {
+    "en": "Pause",
+    "fr": "Pause",
+    "it": "Pausa"
+  },
+  "Platz ": {
+    "en": "Slot ",
+    "fr": "Position ",
+    "it": "Posizione "
+  },
+  "Platz %@": {
+    "en": "Slot %@",
+    "fr": "Position %@",
+    "it": "Posizione %@"
+  },
+  "Plugin deaktiviert.": {
+    "en": "Plugin disabled.",
+    "fr": "Module désactivé.",
+    "it": "Plugin disattivato."
+  },
+  "Plugin geändert · erneut freigeben": {
+    "en": "Plugin changed · Approve again",
+    "fr": "Module modifié · Autorisez-le à nouveau",
+    "it": "Plugin modificato · Autorizza di nuovo"
+  },
+  "Plugin-Ordner": {
+    "en": "Plugin folder",
+    "fr": "Dossier des modules",
+    "it": "Cartella dei plugin"
+  },
+  "Plugin-Ordner öffnen": {
+    "en": "Open plugin folder",
+    "fr": "Ouvrir le dossier des modules",
+    "it": "Apri cartella dei plugin"
+  },
+  "Plugins": {
+    "en": "Plugins",
+    "fr": "Modules",
+    "it": "Plugin"
+  },
+  "Port %@ auf %@ nicht verfügbar. Neuer Versuch in 10 Sekunden.": {
+    "en": "Port %@ unavailable on %@. Retrying in 10 seconds.",
+    "fr": "Port %@ indisponible sur %@. Nouvel essai dans 10 secondes.",
+    "it": "Porta %@ non disponibile su %@. Nuovo tentativo tra 10 secondi."
+  },
+  "Probiere die Kalenderwoche als erstes Plugin aus.": {
+    "en": "Try Week number as your first plugin.",
+    "fr": "Essayez le module Semaine.",
+    "it": "Prova il plugin Settimana."
+  },
+  "Prozesse": {
+    "en": "Processes",
+    "fr": "Processus",
+    "it": "Processi"
+  },
+  "Prüfe Mail …": {
+    "en": "Checking Mail…",
+    "fr": "Vérification de Mail…",
+    "it": "Verifica di Mail…"
+  },
+  "Prüfe Verbindung …": {
+    "en": "Testing connection…",
+    "fr": "Test de connexion…",
+    "it": "Verifica connessione…"
+  },
+  "Prüfen": {
+    "en": "Test",
+    "fr": "Tester",
+    "it": "Verifica"
+  },
+  "Prüfen & aktivieren": {
+    "en": "Test & enable",
+    "fr": "Tester et activer",
+    "it": "Verifica e attiva"
+  },
+  "Quelle nicht erreichbar": {
+    "en": "Source unavailable",
+    "fr": "Source indisponible",
+    "it": "Fonte non disponibile"
+  },
+  "RAM-Limit": {
+    "en": "RAM limit",
+    "fr": "Limite RAM",
+    "it": "Limite RAM"
+  },
+  "Regen": {
+    "en": "Rain",
+    "fr": "Pluie",
+    "it": "Pioggia"
+  },
+  "Regen ": {
+    "en": "Rain ",
+    "fr": "Pluie ",
+    "it": "Pioggia "
+  },
+  "Reminder-Dateien": {
+    "en": "Reminder files",
+    "fr": "Fichiers de rappel",
+    "it": "File promemoria"
+  },
+  "Repositories": {
+    "en": "Repositories",
+    "fr": "Dépôts",
+    "it": "Repository"
+  },
+  "Safari blockiert lokalen Speicher und Cookies. Die Auswahl gilt nur bis zum Neuladen.": {
+    "en": "Safari blocks local storage and cookies. Settings will be lost on reload.",
+    "fr": "Safari bloque le stockage local et les cookies. Les réglages seront perdus au rechargement.",
+    "it": "Safari blocca l’archiviazione locale e i cookie. Le impostazioni andranno perse al ricaricamento."
+  },
+  "Samstag": {
+    "en": "Saturday",
+    "fr": "Samedi",
+    "it": "Sabato"
+  },
+  "Sauber": {
+    "en": "Clean",
+    "fr": "Propres",
+    "it": "Puliti"
+  },
+  "Schauer": {
+    "en": "Showers",
+    "fr": "Averses",
+    "it": "Rovesci"
+  },
+  "Schliessen": {
+    "en": "Close",
+    "fr": "Fermer",
+    "it": "Chiudi"
+  },
+  "Schlüsselbund prüfen oder Token neu eingeben.": {
+    "en": "Check Keychain or enter the token again.",
+    "fr": "Vérifiez le trousseau ou saisissez à nouveau le jeton.",
+    "it": "Verifica il portachiavi o inserisci di nuovo il token."
+  },
+  "Schnee": {
+    "en": "Snow",
+    "fr": "Neige",
+    "it": "Neve"
+  },
+  "Schnittstelle": {
+    "en": "Interface",
+    "fr": "Interface",
+    "it": "Interfaccia"
+  },
+  "September": {
+    "en": "September",
+    "fr": "septembre",
+    "it": "settembre"
+  },
+  "Server": {
+    "en": "Server",
+    "fr": "Serveur",
+    "it": "Server"
+  },
+  "Server nicht erreichbar": {
+    "en": "Server unavailable",
+    "fr": "Serveur indisponible",
+    "it": "Server non disponibile"
+  },
+  "Serveradresse ohne Pfad eingeben. HTTP nur im Heimnetz.": {
+    "en": "Enter the server address without a path. HTTP is only available on the home network.",
+    "fr": "Saisissez l’adresse du serveur sans chemin. HTTP est réservé au réseau local.",
+    "it": "Inserisci l’indirizzo del server senza percorso. HTTP è disponibile solo sulla rete domestica."
+  },
+  "Sieben-Tage-Wetter": {
+    "en": "Seven-day forecast",
+    "fr": "Prévisions sur sept jours",
+    "it": "Previsioni a sette giorni"
+  },
+  "Sitzungstitel der Coding-Assistenten": {
+    "en": "Coding assistant session titles",
+    "fr": "Titres des sessions des assistants de code",
+    "it": "Titoli delle sessioni degli assistenti di programmazione"
+  },
+  "Smart Home": {
+    "en": "Smart Home",
+    "fr": "Maison connectée",
+    "it": "Casa intelligente"
+  },
+  "Smart Home zeigt die Anzahl eingeschalteter Lichter, aktiver Schalter und nicht verfügbarer Entitäten. Der Token bleibt auf diesem Mac.": {
+    "en": "Smart Home counts lights and switches that are on and entities that are unavailable. The Mac stores the token in Keychain.",
+    "fr": "Maison connectée compte les lumières et interrupteurs allumés et les entités indisponibles. Le Mac stocke le jeton dans le trousseau.",
+    "it": "Casa intelligente conta le luci e gli interruttori accesi e le entità non disponibili. Il Mac salva il token nel portachiavi."
+  },
+  "Sonne ": {
+    "en": "Sun ",
+    "fr": "Soleil ",
+    "it": "Sole "
+  },
+  "Sonntag": {
+    "en": "Sunday",
+    "fr": "Dimanche",
+    "it": "Domenica"
+  },
+  "Speichern": {
+    "en": "Save",
+    "fr": "Enregistrer",
+    "it": "Salva"
+  },
+  "Speichern fehlgeschlagen.": {
+    "en": "Could not save.",
+    "fr": "Échec de l’enregistrement.",
+    "it": "Salvataggio non riuscito."
+  },
+  "Sprache": {
+    "en": "Language",
+    "fr": "Langue",
+    "it": "Lingua"
+  },
+  "Startansicht": {
+    "en": "Start screen",
+    "fr": "Écran initial",
+    "it": "Schermata iniziale"
+  },
+  "Starte Kurzbefehl …": {
+    "en": "Running shortcut…",
+    "fr": "Exécution du raccourci…",
+    "it": "Esecuzione del comando…"
+  },
+  "Startet …": {
+    "en": "Starting…",
+    "fr": "Démarrage…",
+    "it": "Avvio…"
+  },
+  "Status": {
+    "en": "Status",
+    "fr": "État",
+    "it": "Stato"
+  },
+  "Stromquelle": {
+    "en": "Power source",
+    "fr": "Alimentation",
+    "it": "Alimentazione"
+  },
+  "Suche fehlgeschlagen. Bitte Ort und Verbindung prüfen.": {
+    "en": "Search failed. Check the location and connection.",
+    "fr": "Échec de la recherche. Vérifiez le lieu et la connexion.",
+    "it": "Ricerca non riuscita. Verifica località e connessione."
+  },
+  "Suche fehlgeschlagen. Bitte Verbindung prüfen.": {
+    "en": "Search failed. Check your connection.",
+    "fr": "Échec de la recherche. Vérifiez votre connexion.",
+    "it": "Ricerca non riuscita. Verifica la connessione."
+  },
+  "Suche läuft …": {
+    "en": "Searching…",
+    "fr": "Recherche…",
+    "it": "Ricerca…"
+  },
+  "Suchen": {
+    "en": "Search",
+    "fr": "Rechercher",
+    "it": "Cerca"
+  },
+  "System": {
+    "en": "System",
+    "fr": "Système",
+    "it": "Sistema"
+  },
+  "TCP-Ports": {
+    "en": "TCP ports",
+    "fr": "Ports TCP",
+    "it": "Porte TCP"
+  },
+  "Tag im Jahr": {
+    "en": "Day of year",
+    "fr": "Jour de l’année",
+    "it": "Giorno dell’anno"
+  },
+  "Termine": {
+    "en": "Events",
+    "fr": "Événements",
+    "it": "Eventi"
+  },
+  "Termine heute": {
+    "en": "Today’s events",
+    "fr": "Agenda du jour",
+    "it": "Eventi di oggi"
+  },
+  "Termine und Erinnerungen mit Titel": {
+    "en": "Event and reminder titles",
+    "fr": "Titres des événements et rappels",
+    "it": "Titoli di eventi e promemoria"
+  },
+  "Termine · 30 Tage": {
+    "en": "Events · 30 days",
+    "fr": "Agenda · 30 jours",
+    "it": "Eventi · 30 giorni"
+  },
+  "Termine, Aufgaben und Mail": {
+    "en": "Events, tasks and mail",
+    "fr": "Événements, tâches et e-mails",
+    "it": "Eventi, attività ed email"
+  },
+  "Testende": {
+    "en": "Test finished",
+    "fr": "Fin des tests",
+    "it": "Fine test"
+  },
+  "Testpaket über 300 MB": {
+    "en": "Test bundle exceeds 300 MB",
+    "fr": "Résultats de test supérieurs à 300 Mo",
+    "it": "Risultati dei test oltre 300 MB"
+  },
+  "Tests": {
+    "en": "Tests",
+    "fr": "Tests",
+    "it": "Test"
+  },
+  "Token abgelehnt. Bitte neu eingeben.": {
+    "en": "Token rejected. Enter it again.",
+    "fr": "Jeton refusé. Saisissez-le à nouveau.",
+    "it": "Token rifiutato. Inseriscilo di nuovo."
+  },
+  "Token auf dem Mac entfernt.": {
+    "en": "Token removed from this Mac.",
+    "fr": "Jeton supprimé de ce Mac.",
+    "it": "Token rimosso dal Mac."
+  },
+  "Token entfernen": {
+    "en": "Remove token",
+    "fr": "Supprimer le jeton",
+    "it": "Rimuovi token"
+  },
+  "Uhr": {
+    "en": "Clock",
+    "fr": "Horloge",
+    "it": "Orologio"
+  },
+  "Unbekannt": {
+    "en": "Unknown",
+    "fr": "Inconnu",
+    "it": "Sconosciuto"
+  },
+  "Ungelesen": {
+    "en": "Unread",
+    "fr": "Non lus",
+    "it": "Non letti"
+  },
+  "Ungelesene Mails": {
+    "en": "Unread mail",
+    "fr": "E-mails non lus",
+    "it": "Email non lette"
+  },
+  "Ungelesene im Posteingang": {
+    "en": "Unread in inbox",
+    "fr": "Non lus dans la boîte de réception",
+    "it": "Non letti in entrata"
+  },
+  "Ungeprüft": {
+    "en": "Unchecked",
+    "fr": "Non vérifiés",
+    "it": "Non verificati"
+  },
+  "Ungültig oder doppelt · ": {
+    "en": "Invalid or duplicate · ",
+    "fr": "Invalide ou en double · ",
+    "it": "Non valido o duplicato · "
+  },
+  "Ungültige Einstellungen. Standardwerte aktiv.": {
+    "en": "Invalid settings. Using defaults.",
+    "fr": "Réglages invalides. Valeurs par défaut utilisées.",
+    "it": "Impostazioni non valide. Uso i valori predefiniti."
+  },
+  "Unklar": {
+    "en": "Uncertain",
+    "fr": "Indéterminées",
+    "it": "Incerte"
+  },
+  "Vault ausgewählt. Die Anzeige wird aktualisiert.": {
+    "en": "Vault selected. Updating dashboard.",
+    "fr": "Coffre sélectionné. Mise à jour en cours.",
+    "it": "Vault selezionato. Aggiornamento in corso."
+  },
+  "Vault auswählen": {
+    "en": "Choose vault",
+    "fr": "Choisir le coffre",
+    "it": "Scegli vault"
+  },
+  "Verbinde": {
+    "en": "Connecting",
+    "fr": "Connexion",
+    "it": "Connessione"
+  },
+  "Verbindung": {
+    "en": "Connection",
+    "fr": "Connexion",
+    "it": "Connessione"
+  },
+  "Verbindung oder Speichern fehlgeschlagen. Serveradresse und Netzwerk prüfen.": {
+    "en": "Connection or save failed. Check the server address and network.",
+    "fr": "Échec de la connexion ou de l’enregistrement. Vérifiez l’adresse du serveur et le réseau.",
+    "it": "Connessione o salvataggio non riusciti. Verifica l’indirizzo del server e la rete."
+  },
+  "Verbindung prüfen": {
+    "en": "Test connection",
+    "fr": "Tester la connexion",
+    "it": "Verifica connessione"
+  },
+  "Verbunden": {
+    "en": "Connected",
+    "fr": "Connecté",
+    "it": "Connesso"
+  },
+  "Verbunden · %@ Lichter an": {
+    "en": "Connected · Lights on · %@",
+    "fr": "Connexion établie · Lumières allumées · %@",
+    "it": "Connesso · Luci accese · %@"
+  },
+  "Vermutlich laufend": {
+    "en": "Likely running",
+    "fr": "En cours (estim.)",
+    "it": "In corso (stima)"
+  },
+  "Voll": {
+    "en": "Full",
+    "fr": "Pleine",
+    "it": "Carica"
+  },
+  "Vollbild öffnen": {
+    "en": "Enter full screen",
+    "fr": "Plein écran",
+    "it": "Schermo intero"
+  },
+  "Vollzugriff": {
+    "en": "Full access",
+    "fr": "Accès complet",
+    "it": "Accesso completo"
+  },
+  "Vorschau aktiviert.": {
+    "en": "Preview enabled.",
+    "fr": "Aperçu activé.",
+    "it": "Anteprima attivata."
+  },
+  "Vorschau ausgeschaltet.": {
+    "en": "Preview disabled.",
+    "fr": "Aperçu désactivé.",
+    "it": "Anteprima disattivata."
+  },
+  "Vorschau nicht verfügbar": {
+    "en": "Preview unavailable",
+    "fr": "Aperçu indisponible",
+    "it": "Anteprima non disponibile"
+  },
+  "Vorschauen im Heimnetz": {
+    "en": "Previews on your home network",
+    "fr": "Aperçus sur le réseau local",
+    "it": "Anteprime sulla rete domestica"
+  },
+  "Warnungen": {
+    "en": "Warnings",
+    "fr": "Avertissements",
+    "it": "Avvisi"
+  },
+  "Web-Administration": {
+    "en": "Web settings",
+    "fr": "Réglages web",
+    "it": "Impostazioni web"
+  },
+  "Weitere Plugins kannst du über das HomePad-Menü am Mac freigeben. Nur ausgewählte Quellen werden abgerufen.": {
+    "en": "Enable more plugins from the HomePad menu on the Mac. Only selected sources are queried.",
+    "fr": "Activez d’autres modules dans le menu HomePad du Mac. Seules les sources choisies sont consultées.",
+    "it": "Attiva altri plugin dal menu HomePad sul Mac. Vengono consultate solo le fonti selezionate."
+  },
+  "Wenn du „Bilder“ manuell öffnest, hat die Wiederherstellung beim Neuladen Vorrang vor der Startansicht.": {
+    "en": "Opening Photos manually overrides the start screen when you reload this tab.",
+    "fr": "Ouvrir Photos manuellement remplace l’écran initial lors du rechargement.",
+    "it": "Se apri Foto manualmente, al ricaricamento la cornice ha la precedenza sulla schermata iniziale."
+  },
+  "Wetter aus": {
+    "en": "Turn weather off",
+    "fr": "Désactiver la météo",
+    "it": "Disattiva meteo"
+  },
+  "Wetter nicht verfügbar": {
+    "en": "Weather unavailable",
+    "fr": "Météo indisponible",
+    "it": "Meteo non disponibile"
+  },
+  "Wettereinstellung gespeichert.": {
+    "en": "Weather settings saved.",
+    "fr": "Réglages météo enregistrés.",
+    "it": "Impostazioni meteo salvate."
+  },
+  "Wetterort": {
+    "en": "Weather location",
+    "fr": "Lieu météo",
+    "it": "Località meteo"
+  },
+  "Widget gespeichert.": {
+    "en": "Widget saved.",
+    "fr": "Widget enregistré.",
+    "it": "Widget salvato."
+  },
+  "Widgets": {
+    "en": "Widgets",
+    "fr": "Widgets",
+    "it": "Widget"
+  },
+  "Zugriff aktiviert.": {
+    "en": "Access enabled.",
+    "fr": "Accès activé.",
+    "it": "Accesso attivato."
+  },
+  "Zugriff anfragen": {
+    "en": "Request access",
+    "fr": "Demander l’accès",
+    "it": "Richiedi accesso"
+  },
+  "Zugriff erteilt.": {
+    "en": "Access granted.",
+    "fr": "Accès accordé.",
+    "it": "Accesso consentito."
+  },
+  "Zugriff nicht verfügbar.": {
+    "en": "Access unavailable.",
+    "fr": "Accès indisponible.",
+    "it": "Accesso non disponibile."
+  },
+  "Zugriff prüfen": {
+    "en": "Check access",
+    "fr": "Vérifier l’accès",
+    "it": "Verifica accesso"
+  },
+  "Zugriffe": {
+    "en": "Access",
+    "fr": "Accès",
+    "it": "Accessi"
+  },
+  "Zugriffe konnten nicht geladen werden. Bitte erneut freigeben.": {
+    "en": "Could not load permissions. Enable access again.",
+    "fr": "Autorisations indisponibles. Veuillez les réactiver.",
+    "it": "Impossibile caricare i permessi. Riattiva gli accessi."
+  },
+  "Zuhause": {
+    "en": "Home",
+    "fr": "Maison",
+    "it": "Casa"
+  },
+  "Zuletzt": {
+    "en": "Last activity",
+    "fr": "Dernière activité",
+    "it": "Ultima attività"
+  },
+  "Zum Übernehmen der Mac-Vorgaben auf „Speichern“ tippen.": {
+    "en": "Tap Save to use Mac defaults.",
+    "fr": "Touchez Enregistrer pour utiliser les réglages du Mac.",
+    "it": "Tocca Salva per usare le impostazioni del Mac."
+  },
+  "Zürich": {
+    "en": "Zurich",
+    "fr": "Zurich",
+    "it": "Zurigo"
+  },
+  "en0 · kumuliert": {
+    "en": "en0 · cumulative",
+    "fr": "en0 · cumul",
+    "it": "en0 · totale"
+  },
+  "https://… oder http://homeassistant.local:8123": {
+    "en": "https://… or http://homeassistant.local:8123",
+    "fr": "https://… ou http://homeassistant.local:8123",
+    "it": "https://… o http://homeassistant.local:8123"
+  },
+  "iPad-Adresse kopieren": {
+    "en": "Copy iPad address",
+    "fr": "Copier l’adresse pour l’iPad",
+    "it": "Copia indirizzo per iPad"
+  },
+  "macOS-Motive": {
+    "en": "macOS pictures",
+    "fr": "Images macOS",
+    "it": "Immagini macOS"
+  },
+  "z. B. Zofingen": {
+    "en": "e.g. Zofingen",
+    "fr": "p. ex. Zofingen",
+    "it": "ad es. Zofingen"
+  },
+  "Änderung fehlgeschlagen. Bitte Schlüsselbund prüfen.": {
+    "en": "Change failed. Check Keychain.",
+    "fr": "Échec de la modification. Vérifiez le trousseau.",
+    "it": "Modifica non riuscita. Verifica il portachiavi."
+  },
+  "Öffnet Mail beim Einrichten. Bestätige die Automation für Mail. HomePad zählt ungelesene Mails im Posteingang.": {
+    "en": "Setup opens Mail. Allow automation for Mail so HomePad can count unread messages in your inbox.",
+    "fr": "La configuration ouvre Mail. Autorisez l’automatisation de Mail pour compter les messages non lus dans votre boîte de réception.",
+    "it": "La configurazione apre Mail. Consenti l’automazione di Mail per contare i messaggi non letti in entrata."
+  },
+  "„%@“ freigeben?": {
+    "en": "Allow “%@”?",
+    "fr": "Autoriser « %@ » ?",
+    "it": "Consentire “%@”?"
+  },
+  "‹ Schlagzeilen": {
+    "en": "‹ Headlines",
+    "fr": "‹ Titres",
+    "it": "‹ Notizie"
+  }
+}

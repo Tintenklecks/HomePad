@@ -1,0 +1,4 @@
+"NSAppleEventsUsageDescription" = "HomePad conta i messaggi non letti. Con le anteprime attive condivide gli oggetti e gli orari di ricezione sulla rete domestica.";
+"NSCalendarsFullAccessUsageDescription" = "HomePad conta gli eventi. Con le anteprime attive condivide i titoli e gli orari sulla rete domestica.";
+"NSRemindersFullAccessUsageDescription" = "HomePad conta i promemoria aperti. Con le anteprime attive condivide i titoli e le scadenze sulla rete domestica.";
+"NSLocalNetworkUsageDescription" = "HomePad rende il pannello disponibile sul tuo iPad tramite la rete privata.";

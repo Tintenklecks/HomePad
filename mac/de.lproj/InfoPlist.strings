@@ -1,0 +1,4 @@
+"NSAppleEventsUsageDescription" = "HomePad zählt ungelesene Mails und zeigt bei aktivierter Vorschau Betreff und Empfangszeit im Heimnetz.";
+"NSCalendarsFullAccessUsageDescription" = "HomePad zählt Termine und zeigt bei aktivierter Vorschau Titel und Zeitpunkt im Heimnetz.";
+"NSRemindersFullAccessUsageDescription" = "HomePad zählt offene Erinnerungen und zeigt bei aktivierter Vorschau Titel und Fälligkeit im Heimnetz.";
+"NSLocalNetworkUsageDescription" = "HomePad stellt das Dashboard im privaten Heimnetz für dein iPad bereit.";
